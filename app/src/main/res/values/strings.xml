@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Chess</string>
+    <string name="undo">Undo</string>
+    <string name="new_game">New game</string>
+    <string name="to_move">%s to move</string>
+    <string name="in_check">%s is in check</string>
+    <string name="checkmate">Checkmate. %s wins</string>
+    <string name="stalemate">Stalemate.</string>
+    <string name="draw">Draw</string>
+    <string name="promote_pawn">Promote pawn to</string>
+    <string name="cancel">Cancel</string>
+    <string name="white">White</string>
+    <string name="black">Black</string>
+    <string name="play_computer">Vs Computer</string>
+    <string name="play_player">Vs Player</string>
+    </resources>
